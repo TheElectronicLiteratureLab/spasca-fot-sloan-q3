@@ -1,4 +1,6 @@
-# Spatial Scaffolding for Future of Text / Sloan grant on auhoring in XR, Quarter 2
+# Spatial Scaffolding for Future of Text / Sloan grant on auhoring in XR, Quarter 3
+
+Live testing https://companion.benetou.fr/index.html?username=q3_demo_ht25_annotatedbibliography_spatial
 
 Building on https://git.benetou.fr/utopiah/text-code-xr-engine this environment aims at authoring academic text in XR, specifically VR first.
 
