@@ -1,0 +1,52 @@
+{
+	"configuration": {
+		"description":"update the URL sequentially because they are hosted on the same domain",
+		"clarification":"usernames are used as identifiers and thus must be unique, even if leading to no behavior change. Example would q1step4 then q1step5.",
+		"prefixurl":"https://companion.benetou.fr/index.html?username="
+	},
+	"content":[
+			{"name":"automated hand testing", "testingurl": ["https://companion.benetou.fr/index.html?username=q2_step_refcards_filtering&emulatexr=true"], "description":"left wrist to show hide/code snippets","usernames":["q1_step_wrist"], "code":["https://git.benetou.fr/utopiah/spasca-fot-sloan-q1/src/branch/main/jxr-core.js#L586-L652", "https://git.benetou.fr/utopiah/spasca-fot-sloan-q1/src/branch/main/jxr-core.js#L674-L729"] },
+			{"name":"refcards filtering", "testingurl": ["https://companion.benetou.fr/index.html?username=q2_step_refcards_filtering&emulatexr=true"], "description":"left wrist to show hide/code snippets","usernames":["q1_step_wrist"], "code":["https://git.benetou.fr/utopiah/spasca-fot-sloan-q1/src/branch/main/jxr-core.js#L586-L652", "https://git.benetou.fr/utopiah/spasca-fot-sloan-q1/src/branch/main/jxr-core.js#L674-L729"] },
+			{"name":"volumetric frames", "video":"https://youtu.be/A_vH3wRVX_4?t=3336", "description":"move the yellow table from center and release it by your desk height", "screenshot":"tabletest.png", "usernames":["tabletest"], "testingurl": ["https://companion.benetou.fr/index.html?username=q2_step_volumetric_frames&emulatexr=true"], "code":["https://git.benetou.fr/utopiah/spasca-fot-sloan-q1/src/branch/main/data/index.html#L675-L684"]},
+{"name":        "icon_tags","usernames":[        "icon_tags"]},
+{"name":        "q2_annotated_bibliography","usernames":[        "q2_annotated_bibliography"]},
+{"name":        "q2_annotated_bibliography_week2","usernames":[        "q2_annotated_bibliography_week2"]},
+{"name":        "q2_drop_for_graph","usernames":[        "q2_drop_for_graph"]},
+{"name":        "q2_immersive_console","usernames":[        "q2_immersive_console"]},
+{"name":        "q2_json_collaborations","usernames":[        "q2_json_collaborations"]},
+{"name":        "q2_lense","usernames":[        "q2_lense"]},
+{"name":        "q2_os_keyboard","usernames":[        "q2_os_keyboard"]},
+{"name":        "q2_pasting","usernames":[        "q2_pasting"]},
+{"name":        "q2_picker","usernames":[        "q2_picker"]},
+{"name":        "q2_remote_ntfy_keyboard","usernames":[        "q2_remote_ntfy_keyboard"]},
+{"name":        "q2_ring_keyboard","usernames":[        "q2_ring_keyboard"]},
+{"name":        "q2_step_contextuallayouts","usernames":[        "q2_step_contextuallayouts"]},
+{"name":        "q2_step_end","usernames":[        "q2_step_end"]},
+{"name":        "q2_step_highlight","usernames":[        "q2_step_highlight"]},
+{"name":        "q2_step_jsonedit","usernames":[        "q2_step_jsonedit"]},
+{"name":        "q2_step_layout_animationtests","usernames":[        "q2_step_layout_animationtests"]},
+{"name":        "q2_step_refcards_filtering","usernames":[        "q2_step_refcards_filtering"]},
+{"name":        "q2_step_start","usernames":[        "q2_step_start"]},
+{"name":        "q2_step_volumetric_frames","usernames":[        "q2_step_volumetric_frames"]},
+{"name":        "q2_visualmetaexport","usernames":[        "q2_visualmetaexport"]},
+{"name":        "q2_visualmetaexport_map","usernames":[        "q2_visualmetaexport_map"]},
+{"name":        "q2_visualmetaexport_map_via_wordpress","usernames":[        "q2_visualmetaexport_map_via_wordpress"]},
+{"name":        "q2_wrist_rotations","usernames":[        "q2_wrist_rotations"]},
+{"name":        "ring_discovery","usernames":[        "ring_discovery"]},
+{"name":        "ring_discovery_with_keyboard","usernames":[        "ring_discovery_with_keyboard"]},
+{"name":        "ring_highlights","usernames":[        "ring_highlights"]},
+{"name":        "temple_test","usernames":[        "temple_test"]},
+{"name":        "q2_most_recent_file","usernames":[        "q2_most_recent_file"]},
+{"name":        "q2_onrelease_lookat","usernames":[        "q2_onrelease_lookat"]}
+	],
+
+	"withemulation":{
+		"keyword":"emulatexr=true",
+		"content":[
+			"q2_lense",
+			"q2_step_refcards_filtering",
+			"q2_step_volumetric_frames",
+			"q2_step_layout_animationtests"
+		]
+	}
+}

@@ -1,0 +1,2 @@
+ffmpeg -i public/poweruser_audiofile.ogg -ar 16000 -y terst.wav
+LD_LIBRARY_PATH=/usr/app/whisper.cpp/build/bin/ /usr/app/whisper.cpp/build/bin/whisper-cli -f terst.wav -m /usr/app/whisper.cpp/models/ggml-base.en.bin 
